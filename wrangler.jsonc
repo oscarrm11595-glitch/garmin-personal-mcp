@@ -6,22 +6,22 @@
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "vars": {
     // REQUIRED: Set to your exact GitHub username. The Worker fails closed if unset.
-    "ALLOWED_GITHUB_LOGIN": "",
+    "ALLOWED_GITHUB_LOGIN": "oscarrm11595-glitch",
     // RECOMMENDED: Your immutable numeric GitHub user ID (`gh api user --jq .id`).
     // When set, both login AND ID must match, so a renamed/recycled username can't get in.
-    "ALLOWED_GITHUB_ID": "",
+    "ALLOWED_GITHUB_ID": "368379864",
     // Comma-separated OAuth redirect hostnames allowed to receive access (blocks consent phishing).
     // Defaults to Claude + Gemini. Add e.g. "localhost,127.0.0.1" for local MCP clients, or "*" for any.
     "ALLOWED_REDIRECT_HOSTS": "claude.ai,oauth-redirect.googleusercontent.com",
     // IANA timezone used for "today" and default date ranges (e.g. "America/New_York").
-    "TIMEZONE": "UTC",
+    "TIMEZONE": "Europe/Madrid",
     // Official Garmin Connect Personal API base URL.
     "GARMIN_BASE_URL": "https://personal.connectapi.garmin.com"
   },
   "kv_namespaces": [
     {
       "binding": "OAUTH_KV",
-      "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+      "id": "416b79fc1b6648dd9fb7d431200f8187"
     }
   ],
   // Free per-IP throttle on /authorize, /callback, /oauth/register, /oauth/token
